@@ -1,6 +1,6 @@
 <div align="center">
 
-# ALİ ÖRER
+# ALİ CAN ÖRER
 
 **Software Developer · Python & JavaScript Automation · Analytical Problem Solver**
 
@@ -36,9 +36,9 @@
 <div align="center">
 
 <!-- LIVE_DATA:START -->
-🟢 **Status:** `ONLINE · NIGHT SESSION · SYSTEMS & REVIEW` · **Sync:** `2026-12-06 21:36 UTC`
+![Live Telemetry Card](./assets/live-telemetry.svg)
 
-> *"Small, verifiable commits beat sporadic bursts of motivation."*
+`DAY #68` · `YEAR 93.4%` · `SYNC: 2026-12-06 21:37 UTC`
 <!-- LIVE_DATA:END -->
 
 </div>
@@ -100,18 +100,6 @@
 | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 | ![Python](https://img.shields.io/badge/Scripting-3776AB?style=flat-square&logo=python&logoColor=white) | ![JavaScript](https://img.shields.io/badge/ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
-
-</div>
-
----
-
-## 📊 GitHub Streak
-
-<div align="center">
-
-<a href="https://git.io/streak-stats">
-  <img src="https://streak-stats.demolab.com?user=AliOrer&theme=github-dark-blue&hide_border=true" alt="AliOrer GitHub Streak" />
-</a>
 
 </div>
 
