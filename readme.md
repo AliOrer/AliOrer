@@ -7,7 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliorer)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alican.orer/)
-[![Email](https://img.shields.io/badge/Email-191005040%40bakircay.edu.tr-2EA44F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nemetosce@gmail.com)
+[![Email](https://img.shields.io/badge/Email-nemetosce@gmail.com-2EA44F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nemetosce@gmail.com)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/aliorer)
 
 </div>
