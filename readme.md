@@ -2,7 +2,7 @@
 
 # ALI CAN ÖRER
 
-### Software Developer · Automation & Web Systems · İzmir, Türkiye
+### Software Developer · Python & JavaScript Automation · Daily Execution
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -31,36 +31,36 @@
 
 ---
 
-## ⚡ Live Telemetry & Status
+## ⚡ Live Telemetry
 
 <div align="center">
 
 <!-- LIVE_DATA:START -->
-📍 **İzmir:** `14.5°C` · Rüzgar `11.2 km/s` · *Güncelleme: 2026-12-07 00:31 UTC*
+🟢 **Status:** `ACTIVE · DAILY BUILD` · **Focus:** `Python Scripts & Automation` · **Sync:** `2026-12-07 00:32 UTC`
 <!-- LIVE_DATA:END -->
 
 </div>
 
 ---
 
-## 🧠 About & Daily Execution
+## 🧠 Engineering & Daily System
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 🎯 What I Focus On
-* **Python & Automation:** Writing clean, repeatable scripts and scheduled `cron` workflows that automate everyday digital tasks.
-* **Front-End & Web Craft:** Building clear, interactive interfaces and client-side tools with **JavaScript**, **HTML5**, and **CSS3**.
-* **Systems & Problem Solving:** Practicing structured problem solving in mathematics and geometry alongside low-level fundamentals in **C** and **C++**.
+### 🎯 Core Focus
+* **Python & Automation:** Writing clean scripts and scheduled workflows that turn repetitive tasks into reliable background routines.
+* **Web & Front-End:** Crafting structured, responsive interfaces and interactive tools with **JavaScript**, **HTML5**, and **CSS3**.
+* **Analytical & Low-Level Practice:** Sharpening problem-solving speed and core programming fundamentals across **C** and **C++**.
 
     </td>
     <td width="50%" valign="top">
 
-### 🔄 How I Work
-* **Daily Consistency:** Small, verifiable progress every day rather than sporadic bursts of effort.
-* **Hands-On Iteration:** Learning by building real scripts, testing edge cases, and refining workflows step by step.
-* **Direct & Transparent:** Focused execution, clean repositories, and straightforward communication via **nemetosce@gmail.com**.
+### 🔄 Execution Standard
+* **Daily Cadence:** Consistent daily commits and structured routines rather than sporadic bursts.
+* **Practical Iteration:** Building small working components, testing edge cases, and improving step by step.
+* **Direct Channel:** Open for technical notes, collaborations, and inquiries via **nemetosce@gmail.com**.
 
     </td>
   </tr>
@@ -68,11 +68,11 @@
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Stack & Tooling
 
 <div align="center">
 
-| Languages | Web & Scripting | Automation & Dev Tools |
+| Core & Scripting | Web & Interface | Workflow & Environment |
 | :---: | :---: | :---: |
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
@@ -83,7 +83,7 @@
 
 ---
 
-## 📊 GitHub Activity & Streak
+## 📊 Contribution Pulse
 
 <div align="center">
 
@@ -99,17 +99,17 @@
 
 ---
 
-## 📬 Connect & Support
+## 📬 Channels
 
-| Channel | Link / Address | Purpose |
+| Platform | Target | Role |
 | :--- | :--- | :--- |
-| **Email** | `nemetosce@gmail.com` | Direct contact, collaborations & inquiries |
-| **LinkedIn** | [linkedin.com/in/aliorer](https://linkedin.com/in/aliorer) | Professional profile & network |
-| **Instagram** | [@alican.orer](https://www.instagram.com/alican.orer/) | Daily progress, routines & updates |
-| **Support** | [buymeacoffee.com/aliorer](https://www.buymeacoffee.com/aliorer) | Buy a coffee to support ongoing projects |
+| **Email** | `nemetosce@gmail.com` | Direct contact & project inquiries |
+| **LinkedIn** | [linkedin.com/in/aliorer](https://linkedin.com/in/aliorer) | Career & professional profile |
+| **Instagram** | [@alican.orer](https://www.instagram.com/alican.orer/) | Daily progress & personal log |
+| **Support** | [buymeacoffee.com/aliorer](https://www.buymeacoffee.com/aliorer) | Support ongoing development |
 
 <div align="center">
 
-<sub>Built with consistency · Automated with GitHub Actions</sub>
+<sub>Built with daily discipline · Updated via GitHub Actions</sub>
 
 </div>
