@@ -1,8 +1,8 @@
 <div align="center">
 
-# ALİ CAN ÖRER
+# ALİ ÖRER
 
-### Software Developer · Python & JavaScript Automation · Analytical Problem Solver
+**Software Developer · Python & JavaScript Automation · Analytical Problem Solver**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -36,7 +36,7 @@
 <div align="center">
 
 <!-- LIVE_DATA:START -->
-🟢 **Status:** `ONLINE · DAILY BUILD` · **Focus:** `Python Scripts & Automation` · **Sync:** `2026-12-07 00:33 UTC`
+🟢 **Status:** `ONLINE · NIGHT SESSION · SYSTEMS & REVIEW` · **Sync:** `2026-12-06 21:34 UTC`
 
 > *"Small, verifiable commits beat sporadic bursts of motivation."*
 <!-- LIVE_DATA:END -->
@@ -47,45 +47,47 @@
 
 ## 🧠 About & Engineering Mindset
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🚀 What I Build
-* **Automation & Tooling:** Clean Python scripts and scheduled GitHub Actions workflows that turn repetitive tasks into reliable background systems.
-* **Web & Front-End:** Responsive interfaces and interactive client-side tools built with **JavaScript**, **HTML5**, and **CSS3**.
-* **Core Fundamentals:** Structured problem solving in mathematics and geometry alongside low-level practice in **C** and **C++**.
-
-    </td>
-    <td width="50%" valign="top">
-
-### 🎯 How I Operate
-* **Consistent Execution:** Daily progress and clean commits built on discipline rather than fleeting motivation.
-* **Iterative Craft:** Shipping small working pieces, testing edge cases, and improving step by step.
-* **Open & Direct:** Easy to reach for technical notes, project ideas, and collaborations via **nemetosce@gmail.com**.
-
-    </td>
-  </tr>
-</table>
+* **Automation & Tooling:** Writing clean Python scripts and scheduled GitHub Actions workflows that turn repetitive tasks into reliable background systems.
+* **Web & Front-End:** Crafting structured, responsive interfaces and interactive client-side tools with **JavaScript**, **HTML5**, and **CSS3**.
+* **Core Fundamentals:** Sharpening analytical problem-solving speed alongside low-level programming fundamentals in **C** and **C++**.
+* **Consistent Execution:** Prioritizing daily progress, clean commits, and steady habits over short-lived motivation spikes.
 
 ---
 
-## 🛠️ Tech Stack & Ecosystem
+## 🚀 Featured Focus & Projects
+
+| Track | Scope | Core Stack |
+| :--- | :--- | :--- |
+| **Workflow Automation** | Scheduled scripts, automated commits, and repeatable background routines | `Python`, `GitHub Actions`, `Git` |
+| **Interactive Web Apps** | Clean front-end tools, live data displays, and responsive interfaces | `JavaScript`, `HTML5`, `CSS3` |
+| **Algorithmic & Core Logic** | Structured problem solving, analytical reasoning, and low-level practice | `C`, `C++`, `Python` |
+
+---
+
+## 🔄 Daily System & Routine
+
+* **Build & Automate:** Develop small, testable scripts and refine automated workflows step by step.
+* **Analytical Practice:** Solve structured problems regularly to keep mental clarity and execution sharp.
+* **Reflect & Log:** Track daily progress and keep repositories clean, readable, and consistent.
+
+---
+
+## 🛠️ Tech Stack & Tooling
 
 <div align="center">
 
-| Programming Languages | Web & Scripting | Automation & Tools |
+| Programming Languages | Web & Scripting | Workflow & Environment |
 | :---: | :---: | :---: |
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
 | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
 | ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| | | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+| ![Python](https://img.shields.io/badge/Scripting-3776AB?style=flat-square&logo=python&logoColor=white) | ![JavaScript](https://img.shields.io/badge/ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
 </div>
 
 ---
 
-## 📈 GitHub Stats & Contribution Pulse
+## 📊 GitHub Stats & Contribution Pulse
 
 <div align="center">
 
@@ -93,7 +95,7 @@
   <img src="https://streak-stats.demolab.com?user=AliOrer&theme=github-dark-blue&hide_border=true" alt="AliOrer GitHub Streak" />
 </a>
 
-<br /><br />
+<br />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=AliOrer&theme=github-compact&hide_border=true&area=true" alt="AliOrer Contribution Graph" />
 
@@ -103,12 +105,12 @@
 
 ## 📬 Connect & Support
 
-| Channel | Link / Address | Focus |
+| Channel | Link / Address | Purpose |
 | :--- | :--- | :--- |
-| **Email** | `nemetosce@gmail.com` | Direct contact & collaborations |
+| **Email** | `nemetosce@gmail.com` | Direct contact, collaborations & inquiries |
 | **LinkedIn** | [linkedin.com/in/aliorer](https://linkedin.com/in/aliorer) | Career & professional network |
-| **Instagram** | [@alican.orer](https://www.instagram.com/alican.orer/) | Daily routines, progress & updates |
-| **Support** | [buymeacoffee.com/aliorer](https://www.buymeacoffee.com/aliorer) | Support ongoing builds & tools |
+| **Instagram** | [@alican.orer](https://www.instagram.com/alican.orer/) | Daily progress, routines & updates |
+| **Support** | [buymeacoffee.com/aliorer](https://www.buymeacoffee.com/aliorer) | Support ongoing development & tools |
 
 <div align="center">
 
