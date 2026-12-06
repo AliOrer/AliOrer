@@ -1,6 +1,6 @@
 <div align="center">
 
-# ALİ CAN ÖRER
+# ALİ ÖRER
 
 **Software Developer · Python & JavaScript Automation · Analytical Problem Solver**
 
@@ -36,7 +36,7 @@
 <div align="center">
 
 <!-- LIVE_DATA:START -->
-🟢 **Status:** `ONLINE · NIGHT SESSION · SYSTEMS & REVIEW` · **Sync:** `2026-12-06 21:34 UTC`
+🟢 **Status:** `ONLINE · NIGHT SESSION · SYSTEMS & REVIEW` · **Sync:** `2026-12-06 21:36 UTC`
 
 > *"Small, verifiable commits beat sporadic bursts of motivation."*
 <!-- LIVE_DATA:END -->
@@ -64,11 +64,29 @@
 
 ---
 
+## 🎯 Current Focus Areas
+
+| Area | Objective | Cadence |
+| :--- | :--- | :--- |
+| **Python Automation** | Building modular scripts, data parsers, and automated workflows | Daily |
+| **Front-End Craft** | Clean DOM logic, responsive layouts, and interactive UI behavior | Weekly |
+| **Problem Solving** | Analytical reasoning, math/geometry practice, and core algorithms | Daily |
+
+---
+
 ## 🔄 Daily System & Routine
 
 * **Build & Automate:** Develop small, testable scripts and refine automated workflows step by step.
 * **Analytical Practice:** Solve structured problems regularly to keep mental clarity and execution sharp.
 * **Reflect & Log:** Track daily progress and keep repositories clean, readable, and consistent.
+
+---
+
+## 📌 Core Principles
+
+* **Simplicity First:** Prefer clear, readable solutions over unnecessary complexity.
+* **Verifiable Progress:** Every commit or script should move a real task or skill forward.
+* **Resilient Systems:** Handle edge cases and failures gracefully instead of assuming ideal conditions.
 
 ---
 
