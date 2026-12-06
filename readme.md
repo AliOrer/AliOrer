@@ -1,31 +1,83 @@
+
+<!-- <div align="center">
+
+# Hi there, I'm Ali Can 👋
+
+**Software Developer from Turkey · Focusing on Python, JavaScript & Automation**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliorer)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/alican.orer/)
+[![Email](https://img.shields.io/badge/Email-nemetosce@gmail.com-2EA44F?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nemetosce@gmail.com)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/aliorer)
+
+</div>
+
+---
+
+### 🚀 About Me
+
+- 🔭 Building automation scripts and web projects with **Python** and **JavaScript**
+- 🌱 Sharpening my skills in **front-end development**
+- 📫 Reach me at **nemetosce@gmail.com**
+
+---
+
+### ⚡ Live Status
+
+<!-- LIVE_DATA:START -->
+
+<!-- LIVE_DATA:END -->
+
+---
+<!--
+### 🛠️ Languages & Tools
+
+<p>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
+  </a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="40" height="40"/>
+  </a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="40" height="40"/>
+  </a>
+</p>
+
+---
+
+### 📊 GitHub Activity
+
+<div align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=AliOrer&theme=default&hide_border=true" alt="GitHub Streak" />
+  </a>
+</div>
+
+-->
+
+
 <div align="center">
 
-# ALİ CAN ÖRER
+# ALI ÖRER
 
-**Software Developer · Python & JavaScript Automation · Analytical Problem Solver**
+`PYTHON` · `JAVASCRIPT` · `AUTOMATION` · `PROBLEM SOLVING`
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+> *"Consistency beats intensity when the system runs every single day."*
 
-<p>
-  <a href="https://linkedin.com/in/aliorer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/alican.orer/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:nemetosce@gmail.com">
-    <img src="https://img.shields.io/badge/nemetosce%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.buymeacoffee.com/aliorer">
-    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111" alt="Buy Me A Coffee" />
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliorer)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nemetosce/)
+[![Email](https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white)](mailto:nemetosce@gmail.com)
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111)](https://www.buymeacoffee.com/aliorer)
 
 </div>
 
@@ -36,86 +88,58 @@
 <div align="center">
 
 <!-- LIVE_DATA:START -->
-![Live Telemetry Card](./assets/live-telemetry.svg)
-
-`DAY #68` · `YEAR 93.4%` · `SYNC: 2026-12-06 21:37 UTC`
+📍 **İzmir:** `14.5°C` · Rüzgar `11.2 km/s` · *Güncelleme: 2026-12-06 21:00 UTC*
 <!-- LIVE_DATA:END -->
 
 </div>
 
 ---
 
-## 🧠 About & Engineering Mindset
+## 🧠 Engineering & Daily Craft
 
-* **Automation & Tooling:** Writing clean Python scripts and scheduled GitHub Actions workflows that turn repetitive tasks into reliable background systems.
-* **Web & Front-End:** Crafting structured, responsive interfaces and interactive client-side tools with **JavaScript**, **HTML5**, and **CSS3**.
-* **Core Fundamentals:** Sharpening analytical problem-solving speed alongside low-level programming fundamentals in **C** and **C++**.
-* **Consistent Execution:** Prioritizing daily progress, clean commits, and steady habits over short-lived motivation spikes.
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
----
+### What I Build & Practice
+* **Automation & Tooling:** Writing clean Python scripts and scheduled workflows that turn repetitive tasks into quiet background systems.
+* **Web & Interfaces:** Crafting clear, responsive front-end logic with HTML, CSS, and JavaScript.
+* **Analytical Discipline:** Solving structured math and geometry problems alongside steady daily study and training routines.
 
-## 🚀 Featured Focus & Projects
+    </td>
+    <td width="50%" valign="top">
 
-| Track | Scope | Core Stack |
-| :--- | :--- | :--- |
-| **Workflow Automation** | Scheduled scripts, automated commits, and repeatable background routines | `Python`, `GitHub Actions`, `Git` |
-| **Interactive Web Apps** | Clean front-end tools, live data displays, and responsive interfaces | `JavaScript`, `HTML5`, `CSS3` |
-| **Algorithmic & Core Logic** | Structured problem solving, analytical reasoning, and low-level practice | `C`, `C++`, `Python` |
+### Current Focus
+* **Core Stack:** Python scripting, GitHub Actions automation, and modern JavaScript fundamentals.
+* **Workflow:** Small, verifiable commits over loud announcements.
+* **Contact:** Direct reach via **nemetosce@gmail.com**.
 
----
-
-## 🎯 Current Focus Areas
-
-| Area | Objective | Cadence |
-| :--- | :--- | :--- |
-| **Python Automation** | Building modular scripts, data parsers, and automated workflows | Daily |
-| **Front-End Craft** | Clean DOM logic, responsive layouts, and interactive UI behavior | Weekly |
-| **Problem Solving** | Analytical reasoning, math/geometry practice, and core algorithms | Daily |
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🔄 Daily System & Routine
-
-* **Build & Automate:** Develop small, testable scripts and refine automated workflows step by step.
-* **Analytical Practice:** Solve structured problems regularly to keep mental clarity and execution sharp.
-* **Reflect & Log:** Track daily progress and keep repositories clean, readable, and consistent.
-
----
-
-## 📌 Core Principles
-
-* **Simplicity First:** Prefer clear, readable solutions over unnecessary complexity.
-* **Verifiable Progress:** Every commit or script should move a real task or skill forward.
-* **Resilient Systems:** Handle edge cases and failures gracefully instead of assuming ideal conditions.
-
----
-
-## 🛠️ Tech Stack & Tooling
+## 🛠️ Stack
 
 <div align="center">
 
-| Programming Languages | Web & Scripting | Workflow & Environment |
+| Core & Scripting | Web & Systems | Workflow |
 | :---: | :---: | :---: |
 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) |
-| ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) |
-| ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
-| ![Python](https://img.shields.io/badge/Scripting-3776AB?style=flat-square&logo=python&logoColor=white) | ![JavaScript](https://img.shields.io/badge/ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=111111) | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+| ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111) | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) | ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) | ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
 
 </div>
 
 ---
 
-## 📬 Connect & Support
-
-| Channel | Link / Address | Purpose |
-| :--- | :--- | :--- |
-| **Email** | `nemetosce@gmail.com` | Direct contact, collaborations & inquiries |
-| **LinkedIn** | [linkedin.com/in/aliorer](https://linkedin.com/in/aliorer) | Career & professional network |
-| **Instagram** | [@alican.orer](https://www.instagram.com/alican.orer/) | Daily progress, routines & updates |
-| **Support** | [buymeacoffee.com/aliorer](https://www.buymeacoffee.com/aliorer) | Support ongoing development & tools |
+## 📈 Contribution Pulse
 
 <div align="center">
 
-<sub>Crafted with daily consistency · Automatically synced with GitHub Actions</sub>
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=AliOrer&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=E6EDF3" alt="AliOrer GitHub Streak" />
+</a>
 
 </div>
