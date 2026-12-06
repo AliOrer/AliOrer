@@ -68,15 +68,15 @@
 
 <div align="center">
 
-# ALI CAN ÖRER
+# ALI ÖRER
 
 `PYTHON` · `JAVASCRIPT` · `AUTOMATION` · `PROBLEM SOLVING`
 
 > *"Consistency beats intensity when the system runs every single day."*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliorer)
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/alican.orer/)
-[![Email](https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white)](mailto:191005040@bakircay.edu.tr)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ali.orer/)
+[![Email](https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white)](mailto:nemetosce@gmail.com)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111)](https://www.buymeacoffee.com/aliorer)
 
 </div>
