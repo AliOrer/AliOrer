@@ -1,6 +1,6 @@
 <div align="center">
 
-# ALİ ÖRER
+# ALİ CAN ÖRER
 
 **Software Developer · Python & JavaScript Automation · Analytical Problem Solver**
 
@@ -87,17 +87,13 @@
 
 ---
 
-## 📊 GitHub Stats & Contribution Pulse
+## 📊 GitHub Streak
 
 <div align="center">
 
 <a href="https://git.io/streak-stats">
   <img src="https://streak-stats.demolab.com?user=AliOrer&theme=github-dark-blue&hide_border=true" alt="AliOrer GitHub Streak" />
 </a>
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AliOrer&theme=github-compact&hide_border=true&area=true" alt="AliOrer Contribution Graph" />
 
 </div>
 
