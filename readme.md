@@ -75,7 +75,7 @@
 > *"Consistency beats intensity when the system runs every single day."*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/aliorer)
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ali.orer/)
+[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/nemetosce/)
 [![Email](https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white)](mailto:nemetosce@gmail.com)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111)](https://www.buymeacoffee.com/aliorer)
 
