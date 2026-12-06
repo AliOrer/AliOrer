@@ -112,7 +112,7 @@
 ### Current Focus
 * **Core Stack:** Python scripting, GitHub Actions automation, and modern JavaScript fundamentals.
 * **Workflow:** Small, verifiable commits over loud announcements.
-* **Contact:** Direct reach via **191005040@bakircay.edu.tr**.
+* **Contact:** Direct reach via **nemetosce@gmail.com**.
 
     </td>
   </tr>
