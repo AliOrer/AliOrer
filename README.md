@@ -8,7 +8,7 @@
 
 <a href="https://linkedin.com/in/aliorer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://www.instagram.com/nemetosce/"><img src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="mailto:nemetosce@gmail.com"><img src="https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white" alt="Email" />nemetosce@gmail.com</a>
+<a href="mailto:nemetosce@gmail.com"><img src="https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
 <a href="https://www.buymeacoffee.com/aliorer"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111" alt="Buy Me A Coffee" /></a>
 
 </div>
