@@ -22,11 +22,11 @@
 <!-- BOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| 🇺🇸 **1 USD** | `Loading...` |
-| 🇪🇺 **1 EUR** | `Loading...` |
-| ₿ **Bitcoin** | `Loading...` |
-| 🌤️ **İzmir** | `Loading...` |
-| 🕒 **Last Sync** | `Loading...` |
+| 🇺🇸 **1 USD** | `50.99 TL` |
+| 🇪🇺 **1 EUR** | `55.18 TL` |
+| ₿ **Bitcoin** | `$46,430` |
+| 🌤️ **İzmir** | `4.6°C · Wind 16.4 km/h` |
+| 🕒 **Last Sync** | `07.12.2026 17:30 (TSI)` |
 <!-- BOT:END -->
 
 </div>
@@ -75,7 +75,10 @@
 ## 📂 Recent Repositories
 
 <!-- REPOS:START -->
-- Updating recent repositories...
+- [**veri-botu-projesi**](https://github.com/AliOrer/veri-botu-projesi) — No description provided.
+- [**20-PROJECTS-WITH-HTML-CSS-JS**](https://github.com/AliOrer/20-PROJECTS-WITH-HTML-CSS-JS) — it contains 20 pretty projetcs
+- [**50-PROJECTS-IN-50-DAYS---HTML-CSS-JS**](https://github.com/AliOrer/50-PROJECTS-IN-50-DAYS---HTML-CSS-JS) — No description provided.
+- [**AliOrer**](https://github.com/AliOrer/AliOrer) — No description provided.
 <!-- REPOS:END -->
 
 ---
