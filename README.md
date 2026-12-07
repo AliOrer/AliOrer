@@ -6,10 +6,10 @@
 
 > *"Consistency beats intensity when the system runs every single day."*
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white]](https://linkedin.com/in/aliorer)
-[[https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white]](https://www.instagram.com/nemetosce/)
-[[https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white]](mailto:nemetosce@gmail.com)
-[[https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111]](https://www.buymeacoffee.com/aliorer)
+<a href="https://linkedin.com/in/aliorer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/nemetosce/"><img src="https://img.shields.io/badge/Instagram-18181B?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="mailto:nemetosce@gmail.com"><img src="https://img.shields.io/badge/Mail-18181B?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href="https://www.buymeacoffee.com/aliorer"><img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=111111" alt="Buy Me A Coffee" /></a>
 
 </div>
 
@@ -18,13 +18,15 @@
 ## ⚡ Live Telemetry
 
 <!-- BOT:START -->
+
 | Metric | Value |
 | :--- | :--- |
-| 🇺🇸 **1 USD** | `50.99 TL` |
-| 🇪🇺 **1 EUR** | `55.18 TL` |
-| ₿ **Bitcoin** | `$46,296` |
-| 🌤️ **İzmir** | `4.6°C · Wind 16.4 km/h` |
-| 🕒 **Last Sync** | `07.12.2026 17:35 (TSI)` |
+| 🇺🇸 **1 USD** | `Loading...` |
+| 🇪🇺 **1 EUR** | `Loading...` |
+| ₿ **Bitcoin** | `Loading...` |
+| 🌤️ **İzmir** | `Loading...` |
+| 🕒 **Last Sync** | `Loading...` |
+
 <!-- BOT:END -->
 
 ---
@@ -56,21 +58,24 @@
 
 ## 🛠️ Stack
 
+<div align="center">
+
 | Core & Scripting | Web & Systems | Workflow |
 | :---: | :---: | :---: |
-| [[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)] | [[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111)] | [[https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)] |
-| [[https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111)] | [[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)] | [[https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)] |
-| [[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)] | [[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)] | [[https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)] |
+| <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111111" alt="JavaScript" /> | <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> |
+| <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111111" alt="C" /> | <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> | <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> |
+| <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /> | <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" /> | <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" /> |
+
+</div>
 
 ---
 
 ## 📂 Recent Repositories
 
 <!-- REPOS:START -->
-- [**veri-botu-projesi**](https://github.com/AliOrer/veri-botu-projesi) — No description provided.
-- [**20-PROJECTS-WITH-HTML-CSS-JS**](https://github.com/AliOrer/20-PROJECTS-WITH-HTML-CSS-JS) — it contains 20 pretty projetcs
-- [**50-PROJECTS-IN-50-DAYS---HTML-CSS-JS**](https://github.com/AliOrer/50-PROJECTS-IN-50-DAYS---HTML-CSS-JS) — No description provided.
-- [**AliOrer**](https://github.com/AliOrer/AliOrer) — No description provided.
+
+- Updating recent repositories...
+
 <!-- REPOS:END -->
 
 ---
@@ -79,8 +84,8 @@
 
 <div align="center">
 
-<a href="[https://git.io/streak-stats](https://git.io/streak-stats)">
-  <img src="[https://streak-stats.demolab.com?user=AliOrer&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=E6EDF3](https://streak-stats.demolab.com?user=AliOrer&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=E6EDF3)" alt="AliOrer GitHub Streak" />
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com?user=AliOrer&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=F78166&currStreakLabel=E6EDF3" alt="AliOrer GitHub Streak" />
 </a>
 
 </div>
