@@ -88,6 +88,13 @@
 <div align="center">
 
 <!-- LIVE_DATA:START -->
+
+### Canlı Piyasa Özeti
+<!-- BOT:START -->
+Henüz güncellenmedi.
+<!-- BOT:END -->
+
+
 📍 **İzmir:** `14.5°C` · Rüzgar `11.2 km/s` · *Güncelleme: 2026-12-06 21:00 UTC*
 <!-- LIVE_DATA:END -->
 
