@@ -99,7 +99,7 @@
 <!-- BOT:END -->
 
 
-📍 **İzmir:** `14.5°C` · Rüzgar `11.2 km/s` · *Güncelleme: 2026-12-06 21:00 UTC*
+📍 **İstanbul:** `14.5°C` · Rüzgar `11.2 km/s` · *Güncelleme: 2026-12-06 21:00 UTC*
 <!-- LIVE_DATA:END -->
 
 </div>
