@@ -26,9 +26,9 @@
 | :--- | :--- |
 | 🇺🇸 **1 USD** | `51.03 TL` |
 | 🇪🇺 **1 EUR** | `55.45 TL` |
-| ₿ **Bitcoin** | `$47,724` |
-| 🌤️ **İzmir** | `7.9°C · Wind 7.0 km/h` |
-| 🕒 **Last Sync** | `08.12.2026 14:11 (TSI)` |
+| ₿ **Bitcoin** | `$47,571` |
+| 🌤️ **İzmir** | `-1.5°C · Wind 5.0 km/h` |
+| 🕒 **Last Sync** | `09.12.2026 01:35 (TSI)` |
 <!-- BOT:END -->
 
 ---
@@ -75,10 +75,10 @@
 ## 📂 Recent Repositories
 
 <!-- REPOS:START -->
+- [**test-reposu**](https://github.com/AliOrer/test-reposu) — No description provided.
 - [**veri-botu-projesi**](https://github.com/AliOrer/veri-botu-projesi) — No description provided.
 - [**20-PROJECTS-WITH-HTML-CSS-JS**](https://github.com/AliOrer/20-PROJECTS-WITH-HTML-CSS-JS) — it contains 20 pretty projetcs
 - [**50-PROJECTS-IN-50-DAYS---HTML-CSS-JS**](https://github.com/AliOrer/50-PROJECTS-IN-50-DAYS---HTML-CSS-JS) — No description provided.
-- [**AliOrer**](https://github.com/AliOrer/AliOrer) — No description provided.
 <!-- REPOS:END -->
 
 ---
