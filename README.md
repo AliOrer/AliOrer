@@ -24,11 +24,11 @@
 <!-- BOT:START -->
 | Metric | Value |
 | :--- | :--- |
-| 🇺🇸 **1 USD** | `51.08 TL` |
-| 🇪🇺 **1 EUR** | `55.48 TL` |
-| ₿ **Bitcoin** | `$50,329` |
-| 🌤️ **İzmir** | `2.9°C · Wind 4.3 km/h` |
-| 🕒 **Last Sync** | `10.12.2026 02:18 (TSI)` |
+| 🇺🇸 **1 USD** | `51.09 TL` |
+| 🇪🇺 **1 EUR** | `55.59 TL` |
+| ₿ **Bitcoin** | `$48,173` |
+| 🌤️ **İzmir** | `12.9°C · Wind 10.7 km/h` |
+| 🕒 **Last Sync** | `10.12.2026 14:30 (TSI)` |
 <!-- BOT:END -->
 
 ---
@@ -75,10 +75,10 @@
 ## 📂 Recent Repositories
 
 <!-- REPOS:START -->
-- [**test-reposu**](https://github.com/AliOrer/test-reposu) — No description provided.
-- [**veri-botu-projesi**](https://github.com/AliOrer/veri-botu-projesi) — No description provided.
-- [**20-PROJECTS-WITH-HTML-CSS-JS**](https://github.com/AliOrer/20-PROJECTS-WITH-HTML-CSS-JS) — it contains 20 pretty projetcs
-- [**50-PROJECTS-IN-50-DAYS---HTML-CSS-JS**](https://github.com/AliOrer/50-PROJECTS-IN-50-DAYS---HTML-CSS-JS) — No description provided.
+- [**login_pages_html-css**](https://github.com/AliOrer/login_pages_html-css) — it contains different login pages that I tried to do
+- [**only_html-css_projects**](https://github.com/AliOrer/only_html-css_projects) — No description provided.
+- [**API-Projects---Basic**](https://github.com/AliOrer/API-Projects---Basic) — No description provided.
+- [**basic_html-css-js_projects**](https://github.com/AliOrer/basic_html-css-js_projects) — I will create basic projects with html-css-js
 <!-- REPOS:END -->
 
 ---
