@@ -26,9 +26,9 @@
 | :--- | :--- |
 | 🇺🇸 **1 USD** | `51.74 TL` |
 | 🇪🇺 **1 EUR** | `54.87 TL` |
-| ₿ **Bitcoin** | `$50,937` |
-| 🌤️ **İzmir** | `13.3°C · Wind 3.6 km/h` |
-| 🕒 **Last Sync** | `31.12.2026 15:05 (TSI)` |
+| ₿ **Bitcoin** | `$49,232` |
+| 🌤️ **İzmir** | `N/A` |
+| 🕒 **Last Sync** | `31.12.2026 23:07 (TSI)` |
 <!-- BOT:END -->
 
 ---
@@ -75,10 +75,7 @@
 ## 📂 Recent Repositories
 
 <!-- REPOS:START -->
-- [**login_pages_html-css**](https://github.com/AliOrer/login_pages_html-css) — it contains different login pages that I tried to do
-- [**only_html-css_projects**](https://github.com/AliOrer/only_html-css_projects) — No description provided.
-- [**API-Projects---Basic**](https://github.com/AliOrer/API-Projects---Basic) — No description provided.
-- [**basic_html-css-js_projects**](https://github.com/AliOrer/basic_html-css-js_projects) — I will create basic projects with html-css-js
+- No public repositories found.
 <!-- REPOS:END -->
 
 ---
